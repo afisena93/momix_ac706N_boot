@@ -1,0 +1,11 @@
+{
+  "format": "BR29 loader-returned FD05 bytes (not proven raw physical flash)",
+  "tool": "v0.6",
+  "utc": "2026-12-25T08:26:23.424589+00:00",
+  "jedec_id": "856013",
+  "bytes": 524288,
+  "pass_A_sha256": "e840ac707696cf6e9b1630580b32e57c6f067d4c4b7c41693c1b3c07687fa34e",
+  "pass_B_sha256": "e840ac707696cf6e9b1630580b32e57c6f067d4c4b7c41693c1b3c07687fa34e",
+  "passes": "ascending and descending, byte identical",
+  "device_commands": "INQUIRY FC0A FC0B FD05 only"
+}

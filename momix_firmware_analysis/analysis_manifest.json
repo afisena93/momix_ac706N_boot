@@ -1,0 +1,48 @@
+{
+  "source": "momix_original_A.bin",
+  "source_sha256": "e840ac707696cf6e9b1630580b32e57c6f067d4c4b7c41693c1b3c07687fa34e",
+  "format": "JLFS / new firmware",
+  "pid": "AC706N",
+  "vid": "0.01",
+  "fs_version": 20,
+  "entry_point": "0x07E00100",
+  "app_area_flash_offset": "0x000E00",
+  "warning": "Analysis-only extracts. Not a complete firmware or flash/restore image. No audio resource files, key_mac or VM/BTIF exported. Boot bank still compressed.",
+  "files": [
+    {
+      "name": "app.bin",
+      "flash_offset": "0x000F00",
+      "bytes": 321288,
+      "crc16_xmodem": "CDC6",
+      "sha256": "62f948a3d427106ffe795468932be42ef874fee1da7818716d70c1d2790ab71c"
+    },
+    {
+      "name": "cfg_tool.bin",
+      "flash_offset": "0x050468",
+      "bytes": 650,
+      "crc16_xmodem": "7C99",
+      "sha256": "fb583805eadc438f87dd0eb38ba48871e3c17365703814db538bc58b01500029"
+    },
+    {
+      "name": "stream.bin",
+      "flash_offset": "0x050712",
+      "bytes": 9002,
+      "crc16_xmodem": "ED0C",
+      "sha256": "90d2fa26a95ca0370992042308cb9d4f2d140f81fe49ee6b4aefaf479f3ae05f"
+    },
+    {
+      "name": "uboot_decoded_compressed.boot",
+      "flash_offset": "0x0000A0",
+      "bytes": 3313,
+      "crc16_xmodem": "C275",
+      "sha256": "1c5d65873d65fbd4d36b9555ebf6a1da483468c097e0ffd85ab8050c127e6f06"
+    }
+  ],
+  "boot_config": {
+    "SPI": "4_3_0_0",
+    "UTTX": "PA05",
+    "UTBD": 2000000,
+    "RESET": "PB01_08_0",
+    "SD_LATCH_IO": "PB02_PB08"
+  }
+}
