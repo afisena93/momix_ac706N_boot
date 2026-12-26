@@ -1,0 +1,86 @@
+{
+  "status": "PASS_OFFLINE_ONLY",
+  "format": "BR29 FD05 dump candidate; raw physical layout/restorability not proven",
+  "original_sha256": "e840ac707696cf6e9b1630580b32e57c6f067d4c4b7c41693c1b3c07687fa34e",
+  "stream_original_sha256": "90d2fa26a95ca0370992042308cb9d4f2d140f81fe49ee6b4aefaf479f3ae05f",
+  "stream_v02_sha256": "bd09fa853ddd8d936d9fb2610a11606f3c6edf16cedcf131ee98d4935750cf78",
+  "candidate_sha256": "bfc62b8d9223fb462de7c89d55e58d08e6ae857c0a1da012e0a02e9af3591793",
+  "size_bytes": 524288,
+  "changed_bytes": 8,
+  "header_crc16": {
+    "original": "A8EE",
+    "candidate": "944D"
+  },
+  "stream_crc16": {
+    "original": "ED0C",
+    "candidate": "5257"
+  },
+  "changes": [
+    {
+      "offset": "0x0506F2",
+      "original": "A1",
+      "candidate": "02"
+    },
+    {
+      "offset": "0x0506F3",
+      "original": "36",
+      "candidate": "0A"
+    },
+    {
+      "offset": "0x0506F4",
+      "original": "11",
+      "candidate": "4A"
+    },
+    {
+      "offset": "0x0506F5",
+      "original": "F6",
+      "candidate": "49"
+    },
+    {
+      "offset": "0x051282",
+      "original": "05",
+      "candidate": "5D"
+    },
+    {
+      "offset": "0x051283",
+      "original": "9F",
+      "candidate": "9C"
+    },
+    {
+      "offset": "0x05201E",
+      "original": "6C",
+      "candidate": "D8"
+    },
+    {
+      "offset": "0x05201F",
+      "original": "F9",
+      "candidate": "3B"
+    }
+  ],
+  "affected_4k_regions_assuming_raw_mapping": [
+    "0x050000",
+    "0x051000",
+    "0x052000"
+  ],
+  "checks": [
+    "exact input hashes",
+    "JLFS structure and CRC",
+    "ENC original round-trip",
+    "5 target gains -90 dB",
+    "82 non-target record payloads unchanged",
+    "USB capture +4 dB",
+    "LE EQ 0 dB",
+    "app and parent CRC preserved",
+    "cfg and tone resource CRC preserved",
+    "exact 8-byte diff",
+    "full inverse byte equality"
+  ],
+  "limitations": [
+    "Preset 1 shares EQ curve of presets 2-5 in V02",
+    "attenuation is not a routing disconnect",
+    "active monitor pipeline and analog bypass not confirmed",
+    "not an official upgrade package",
+    "hardware recovery and flash write/erase protocol unverified",
+    "no hardware test or commands"
+  ]
+}
